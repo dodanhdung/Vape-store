@@ -30,8 +30,7 @@ This is the backend project for a vape e-commerce website, built with Java and S
 
 1.  **Clone the repository:**
     ```bash
-    git clone <YOUR_REPO_URL>
-    cd BanVapeBack-f2e0a2ab6a90458861995bfda9a402fbac9d40b7
+    git clone https://github.com/dodanhdung/Vape-store.git
     ```
 
 2.  **Initialize the MySQL database using Docker:**
